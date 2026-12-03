@@ -1,0 +1,20 @@
+{
+  "name": "모두의핑퐁",
+  "short_name": "모두의핑퐁",
+  "description": "탁구 팀원 찾기, 부수·대회 기록, 선수 정보를 한곳에서.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#165dff",
+  "background_color": "#0b0d12",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
