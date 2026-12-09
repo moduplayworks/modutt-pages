@@ -98,7 +98,8 @@ function clubNotice(payload) {
     body: template.replace("{event}", () => name.slice(0, 100)),
     // One notice per club and event, so different clubs never replace each other.
     tag: payload.path,
-    path: payload.path,
+    // A join request is for the managers: open the member tab, where the request is approved.
+    path: payload.kind === "join_request" ? payload.path + "?tab=members" : payload.path,
   };
 }
 

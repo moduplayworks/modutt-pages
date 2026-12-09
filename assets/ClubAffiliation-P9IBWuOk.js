@@ -1,1 +1,0 @@
-import{u as r,j as i}from"./index-BBY6gCpO.js";function o({clubs:n}){const{t}=r();return n?.length?i.jsxs("p",{className:"club-affiliation",children:[i.jsx("span",{children:t("club.affiliation")}),n.map((s,l)=>i.jsx("strong",{children:s},`${l}-${s}`))]}):null}export{o as C};
