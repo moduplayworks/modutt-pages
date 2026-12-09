@@ -1,1 +1,0 @@
-import{j as e}from"./index-fb5S5Joc.js";import{P as o}from"./ProductPageHeader-BTxR68IP.js";function s(a){return e.jsx(o,{...a,className:"account-page-header",copyClassName:"account-page-header-copy",actionsClassName:"account-page-header-actions"})}export{s as A};
