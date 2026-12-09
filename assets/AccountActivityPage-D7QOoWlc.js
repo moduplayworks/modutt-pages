@@ -1,1 +1,0 @@
-import{Y as o,V as c,j as n,aj as a}from"./index-Df6MBHtS.js";function i(){const{preview:e}=o(),{search:t}=c();return n.jsx(a,{replace:!0,to:e?`/account/preview${t}`:`/join/mine${t}`})}export{i as AccountActivityPage};

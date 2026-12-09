@@ -1,1 +1,0 @@
-import{bF as t,bG as a,t as e}from"./index-Df6MBHtS.js";function s(i,n){return e(n,`browse.divisions.${i}`)}function b(i,n,o){if(o==="ko")return t(i,n);const r=a(i,n);return i?`${s(i,o)} ${r}`:r}function u(i,n){return e(n,`browse.events.${i}`)}export{b as a,s as b,u as l};
