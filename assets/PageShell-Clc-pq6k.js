@@ -1,0 +1,1 @@
+import{j as s}from"./index-D1O-7aXm.js";function i({width:e="wide",className:a,...l}){return s.jsx("main",{...l,className:["page-shell",`page-shell--${e}`,a].filter(Boolean).join(" ")})}export{i as P};

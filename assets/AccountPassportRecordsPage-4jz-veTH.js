@@ -1,1 +1,0 @@
-import{Y as e,U as r,j as s,aj as o,ab as c,ac as n}from"./index-BiqOSFc5.js";function p(){const{preview:t}=e(),[a]=r();return s.jsx(o,{replace:!0,to:c("records",n(a.get("returnTo")),t)})}export{p as AccountPassportRecordsPage};
