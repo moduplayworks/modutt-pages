@@ -57,6 +57,14 @@ const CLUB_COPY = {
   },
 };
 
+const JOIN_REQUEST_NAMED = {
+  ko: "{name}님이 가입을 신청했어요",
+  en: "{name} asked to join",
+  ja: "{name}さんが参加を申請しました",
+  "zh-Hans": "{name}申请加入",
+  "zh-Hant": "{name}申請加入",
+};
+
 const CLUB_PATH = /^club\/[0-9a-f-]{36}(\/events\/[0-9a-f-]{36})?$/u;
 
 function deviceLocale() {
@@ -93,9 +101,16 @@ function clubNotice(payload) {
     return null;
   const name = typeof payload.event === "string" ? payload.event : "";
   if (template.includes("{event}") && !name) return null;
+  // Only a join request names a person: the applicant, for the managers who will decide on it.
+  const applicant =
+    payload.kind === "join_request" && typeof payload.applicant === "string"
+      ? payload.applicant.trim().slice(0, 30)
+      : "";
   return {
     title: payload.club.slice(0, 60),
-    body: template.replace("{event}", () => name.slice(0, 100)),
+    body: applicant
+      ? JOIN_REQUEST_NAMED[deviceLocale()].replace("{name}", () => applicant)
+      : template.replace("{event}", () => name.slice(0, 100)),
     // One notice per club and event, so different clubs never replace each other.
     tag: payload.path,
     // A join request is for the managers: open the member tab, where the request is approved.
