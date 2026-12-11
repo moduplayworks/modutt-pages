@@ -1,1 +1,0 @@
-.page-shell{box-sizing:border-box;width:100%;max-width:var(--modutt-shell-max);margin-inline:auto;padding-inline:var(--modutt-shell-gutter)}.page-shell--reading{max-width:var(--modutt-reading-max)}.page-shell--focus{max-width:var(--modutt-focus-max)}.page-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}

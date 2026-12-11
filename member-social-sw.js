@@ -118,19 +118,22 @@ function clubNotice(payload) {
   };
 }
 
+const GENERIC_NOTICE = {
+  title: "탁구 소식이 도착했어요",
+  body: "팔로우와 조인 소식을 알림함에서 확인해 주세요.",
+  tag: "member-social",
+  path: "account/activity",
+};
+
 function noticeFor(payload) {
   if (payload.type === "test") {
     const [title, body] = TEST_COPY[deviceLocale()];
     return { title, body, tag: "push-test", path: "account/settings" };
   }
-  return (
-    (payload.type === "club" && clubNotice(payload)) || {
-      title: "탁구 소식이 도착했어요",
-      body: "팔로우와 조인 소식을 알림함에서 확인해 주세요.",
-      tag: "member-social",
-      path: "account/activity",
-    }
-  );
+  // Friend news is listed and read in the inbox; the activity address leads to the join screen.
+  if (payload.type === "member-social")
+    return { ...GENERIC_NOTICE, path: "account/notifications" };
+  return (payload.type === "club" && clubNotice(payload)) || GENERIC_NOTICE;
 }
 
 self.addEventListener("push", (event) => {
