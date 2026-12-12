@@ -1,0 +1,1 @@
+import{Y as c,j as n,aq as s}from"./index-C_kEJbe7.js";function i(){const{pathname:t,search:o,hash:a}=c(),e=t.startsWith("/account/preview/")?"/account/preview":"/account";return n.jsx(s,{to:e+"/follows"+o+a,replace:!0})}export{i as AccountConnectionsPage};
