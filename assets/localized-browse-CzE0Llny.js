@@ -1,0 +1,1 @@
+import{cc as t,cd as a,t as e}from"./index-S-szY-q9.js";function s(i,n){return e(n,`browse.divisions.${i}`)}function v(i,n,o){if(o==="ko")return t(i,n);const r=a(i,n);return i?`${s(i,o)} ${r}`:r}function u(i,n){return e(n,`browse.events.${i}`)}export{v as a,s as b,u as l};
