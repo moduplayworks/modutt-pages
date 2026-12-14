@@ -1,0 +1,1 @@
+import{j as e,bC as t}from"./index-DxnHVqs_.js";function a(){return e.jsx(t,{section:"appearance"})}export{a as AppearancePage};
