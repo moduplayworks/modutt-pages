@@ -1,1 +1,0 @@
-import{Y as c,j as n,ar as s}from"./index-CUVl92lr.js";function i(){const{pathname:t,search:o,hash:a}=c(),e=t.startsWith("/account/preview/")?"/account/preview":"/account";return n.jsx(s,{to:e+"/follows"+o+a,replace:!0})}export{i as AccountConnectionsPage};
