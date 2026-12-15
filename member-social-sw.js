@@ -1,9 +1,13 @@
 // Member push worker. Follow and join notices stay generic on purpose (no names, tournaments or teams).
 // Club notices are the one exception: they name the club and the event, never a person (ADR-0016).
-// A "test" push is sent by the member's own "send a test notification" button.
+// A "test" push is sent by the member's own "send a test notification" button. A "saju" push is the
+// opt-in morning fortune: the headline only, opening the fortune screen.
 const TEST_COPY = {
   ko: ["테스트 알림이에요", "이 기기에서 알림이 잘 오고 있어요."],
-  en: ["This is a test notification", "Notifications are working on this device."],
+  en: [
+    "This is a test notification",
+    "Notifications are working on this device.",
+  ],
   ja: ["テスト通知です", "この端末で通知が届いています。"],
   "zh-Hans": ["这是一条测试通知", "此设备可以正常接收通知。"],
   "zh-Hant": ["這是一則測試通知", "此裝置可以正常接收通知。"],
@@ -114,7 +118,10 @@ function clubNotice(payload) {
     // One notice per club and event, so different clubs never replace each other.
     tag: payload.path,
     // A join request is for the managers: open the member tab, where the request is approved.
-    path: payload.kind === "join_request" ? payload.path + "?tab=members" : payload.path,
+    path:
+      payload.kind === "join_request"
+        ? payload.path + "?tab=members"
+        : payload.path,
   };
 }
 
@@ -125,6 +132,17 @@ const GENERIC_NOTICE = {
   path: "account/activity",
 };
 
+function sajuNotice(payload) {
+  if (typeof payload.headline !== "string" || !payload.headline.trim())
+    return null;
+  return {
+    title: "오늘의 탁구 운세",
+    body: payload.headline.trim().slice(0, 100),
+    tag: "saju-daily",
+    path: "saju",
+  };
+}
+
 function noticeFor(payload) {
   if (payload.type === "test") {
     const [title, body] = TEST_COPY[deviceLocale()];
@@ -133,12 +151,16 @@ function noticeFor(payload) {
   // Friend news is listed and read in the inbox; the activity address leads to the join screen.
   if (payload.type === "member-social")
     return { ...GENERIC_NOTICE, path: "account/notifications" };
+  if (payload.type === "saju") return sajuNotice(payload) || GENERIC_NOTICE;
   return (payload.type === "club" && clubNotice(payload)) || GENERIC_NOTICE;
 }
 
 self.addEventListener("push", (event) => {
   const { title, body, tag, path } = noticeFor(pushPayload(event));
-  const icon = new URL("modutt-favicon.png", self.registration.scope).toString();
+  const icon = new URL(
+    "modutt-favicon.png",
+    self.registration.scope,
+  ).toString();
   event.waitUntil(
     self.registration.showNotification(title, {
       body,
@@ -158,10 +180,12 @@ self.addEventListener("notificationclick", (event) => {
       : "account/activity";
   const target = new URL(path, self.registration.scope).toString();
   event.waitUntil(
-    self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((clients) => {
-      const existing = clients.find((client) => client.url === target);
-      if (existing && "focus" in existing) return existing.focus();
-      return self.clients.openWindow(target);
-    }),
+    self.clients
+      .matchAll({ type: "window", includeUncontrolled: true })
+      .then((clients) => {
+        const existing = clients.find((client) => client.url === target);
+        if (existing && "focus" in existing) return existing.focus();
+        return self.clients.openWindow(target);
+      }),
   );
 });
