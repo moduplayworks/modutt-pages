@@ -1,1 +1,0 @@
-import{cq as t,cr as a,t as e}from"./index-CO0cOJ5h.js";function s(i,n){return e(n,`browse.divisions.${i}`)}function c(i,n,o){if(o==="ko")return t(i,n);const r=a(i,n);return i?`${s(i,o)} ${r}`:r}function u(i,n){return e(n,`browse.events.${i}`)}export{c as a,s as b,u as l};
