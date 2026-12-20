@@ -1,0 +1,1 @@
+import"./passport-records-6AbzaYJt.js";function n(t){return{participation:t("account.participationResult"),winner:t("account.winnerResult"),runner_up:t("account.runnerUpResult"),third:t("account.thirdResult"),other_award:t("account.otherAwardResult")}}export{n as g};
