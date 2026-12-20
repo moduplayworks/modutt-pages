@@ -1,14 +1,14 @@
 {
   "name": "모두의핑퐁",
   "short_name": "모두의핑퐁",
-  "description": "탁구 팀원 찾기, 부수·대회 기록, 선수 정보를 한곳에서.",
+  "description": "탁구 부수·기록, 대회 캘린더, 탁구지도와 오늘의 탁구 운세를 한곳에서.",
   "lang": "ko",
   "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "theme_color": "#165dff",
-  "background_color": "#0b0d12",
+  "theme_color": "#067a57",
+  "background_color": "#f2f7f5",
   "icons": [
     {
       "src": "apple-touch-icon.png",
