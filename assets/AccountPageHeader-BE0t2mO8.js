@@ -1,0 +1,1 @@
+import{j as e}from"./index-BNplrBYh.js";import{P as o}from"./ProductPageHeader-Bi0wNpUc.js";function s(a){return e.jsx(o,{...a,className:"account-page-header",copyClassName:"account-page-header-copy",actionsClassName:"account-page-header-actions"})}export{s as A};
