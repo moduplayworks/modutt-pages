@@ -1,1 +1,0 @@
-import{Y as s,j as c,as as n}from"./index-DiDy12ZN.js";function i(){const{pathname:t,search:o,hash:a}=s(),e=t.startsWith("/account/preview/")?"/account/preview":"/account";return c.jsx(n,{to:e+"/follows"+o+a,replace:!0})}export{i as AccountConnectionsPage};
