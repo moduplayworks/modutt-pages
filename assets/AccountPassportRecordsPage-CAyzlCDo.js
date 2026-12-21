@@ -1,0 +1,1 @@
+import{a3 as e,Z as r,j as s,av as o,al as c,am as n}from"./index-BNL_0sDo.js";function p(){const{preview:a}=e(),[t]=r();return s.jsx(o,{replace:!0,to:c("records",n(t.get("returnTo")),a)})}export{p as AccountPassportRecordsPage};
