@@ -1,1 +1,0 @@
-import{$ as c,j as n,av as s}from"./index-BC6dYL67.js";function i(){const{pathname:t,search:o,hash:a}=c(),e=t.startsWith("/account/preview/")?"/account/preview":"/account";return n.jsx(s,{to:e+"/follows"+o+a,replace:!0})}export{i as AccountConnectionsPage};
