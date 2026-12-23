@@ -1,1 +1,0 @@
-import{a4 as e,Z as r,j as s,aw as o,am as c,an as n}from"./index--M1DiwIh.js";function p(){const{preview:a}=e(),[t]=r();return s.jsx(o,{replace:!0,to:c("records",n(t.get("returnTo")),a)})}export{p as AccountPassportRecordsPage};
