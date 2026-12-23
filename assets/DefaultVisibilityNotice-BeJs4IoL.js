@@ -1,1 +1,0 @@
-import{u as o,a4 as a,j as i,L as n,am as c}from"./index-DqZwdIAl.js";function u({newTab:e=!1}){const{t}=o(),{preview:s}=a();return i.jsxs("p",{className:"account-help",children:[t("account.defaultVisibilityNotice")," ",i.jsx(n,{to:c("passport-visibility",void 0,s),...e?{target:"_blank",rel:"noopener noreferrer"}:{},children:t("account.defaultVisibilityLink")})]})}export{u as D};
