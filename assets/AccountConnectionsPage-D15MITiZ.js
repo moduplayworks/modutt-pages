@@ -1,0 +1,1 @@
+import{a0 as c,j as n,ax as s}from"./index-V_-JUCg1.js";function i(){const{pathname:t,search:o,hash:a}=c(),e=t.startsWith("/account/preview/")?"/account/preview":"/account";return n.jsx(s,{to:e+"/follows"+o+a,replace:!0})}export{i as AccountConnectionsPage};
