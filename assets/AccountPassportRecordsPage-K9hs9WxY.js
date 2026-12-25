@@ -1,0 +1,1 @@
+import{a5 as e,$ as o,j as r,ax as s,an as c,ao as n}from"./index-Lex-xGlN.js";function p(){const{preview:a}=e(),[t]=o();return r.jsx(s,{replace:!0,to:c("records",n(t.get("returnTo")),a)})}export{p as AccountPassportRecordsPage};
