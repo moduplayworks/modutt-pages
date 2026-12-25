@@ -1,1 +1,0 @@
-import"./passport-records-QV1-kj9A.js";function n(t){return{participation:t("account.participationResult"),winner:t("account.winnerResult"),runner_up:t("account.runnerUpResult"),third:t("account.thirdResult"),other_award:t("account.otherAwardResult")}}export{n as g};
