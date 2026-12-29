@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "source_repository": "moduplayworks/modutt-mono",
-  "source_sha": "be64362dec35e0a00191d1baf47f2690c3cbba96",
-  "version": "2026.52.65",
+  "source_sha": "1e7ae9a66c9244bba5ced74e8fd0afba1ae31c5d",
+  "version": "2026.52.66",
   "site_url": "https://modutt.kr/",
   "transport_base_path": "/",
   "product_route_prefix": "/busu"
